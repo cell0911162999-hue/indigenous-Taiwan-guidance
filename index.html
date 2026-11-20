@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魯凱與排灣的階層社會｜導讀</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+section {
+  --dark: #2A1D15;
+  --light: #F5EFE4;
+  --light2: #EADFCB;
+  --paper: #FBF8F2;
+  --rukai: #A8432A;
+  --paiwan: #D9A441;
+  --paiwan-ink: #7A5512;
+  --soft: #5C4A3D;
+  background: #F5EFE4;
+  color: #2A1D15;
+  font-family: 'Noto Sans TC', Arial, sans-serif;
+  padding: 128px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.dark { background: #2A1D15; color: #F5EFE4; }
+.accent { background: #A8432A; color: #F5EFE4; }
+.cover { justify-content: space-between; }
+.head { display: flex; flex-direction: column; gap: 12px; }
+.eyebrow { font-size: 24px; font-weight: 700; letter-spacing: 4px; color: #A8432A; }
+.eyebrow-b { font-size: 24px; font-weight: 700; letter-spacing: 4px; color: #7A5512; }
+.eyebrow-light { font-size: 24px; font-weight: 700; letter-spacing: 4px; color: #D9A441; }
+h1 { font-family: 'Noto Serif TC', Georgia, serif; font-weight: 700; }
+.title { font-size: 120px; line-height: 1.15; color: #F5EFE4; }
+h2 { font-family: 'Noto Serif TC', Georgia, serif; font-size: 64px; font-weight: 700; line-height: 1.2; }
+h3 { font-size: 44px; font-weight: 700; line-height: 1.3; }
+.sub { font-size: 44px; line-height: 1.4; color: #EADFCB; }
+.names { font-size: 32px; color: #EADFCB; }
+.body { font-size: 32px; line-height: 1.5; }
+.note { font-size: 24px; line-height: 1.5; color: #5C4A3D; }
+.t-rukai { color: #A8432A; }
+.t-paiwan { color: #7A5512; }
+.row { display: flex; gap: 24px; }
+.card { background: #FBF8F2; border-radius: 16px; padding: 36px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.card-dark { background: #2A1D15; color: #F5EFE4; border-radius: 16px; padding: 36px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.card-note { font-size: 24px; line-height: 1.5; color: #EADFCB; }
+.stat { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.num { font-family: 'Noto Serif TC', Georgia, serif; font-size: 64px; font-weight: 700; line-height: 1.1; color: #7A5512; }
+.num-r { font-family: 'Noto Serif TC', Georgia, serif; font-size: 64px; font-weight: 700; line-height: 1.1; color: #A8432A; }
+.lbl { font-size: 24px; line-height: 1.4; color: #5C4A3D; }
+.band { background: #2A1D15; color: #F5EFE4; border-radius: 16px; padding: 28px 40px; font-size: 32px; font-weight: 700; }
+.stage { position: relative; width: 1664px; }
+.node { position: absolute; box-sizing: border-box; border-radius: 16px; padding: 20px 32px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; }
+.n-dark { background: #2A1D15; color: #F5EFE4; }
+.n-light { background: #EADFCB; color: #2A1D15; }
+.n-ochre { background: #D9A441; color: #2A1D15; }
+.n-paper { background: #FBF8F2; color: #2A1D15; border: 3px solid #D8CBB4; }
+.node-title { font-size: 44px; font-weight: 700; line-height: 1.25; text-align: center; }
+.node-sub { font-size: 24px; line-height: 1.4; text-align: center; }
+.node-body { font-size: 32px; line-height: 1.4; text-align: center; }
+.lab { position: absolute; font-size: 32px; font-weight: 700; line-height: 1.3; }
+.conn { color: #5C4A3D; border-width: 4px; }
+.conn-dash { color: #7A5512; border-width: 4px; border-style: dashed; }
+.pyr { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 12px; flex: 1; }
+.bar { height: 96px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.bar-text { font-size: 32px; font-weight: 700; }
+.icon-r { width: 64px; height: 64px; color: #A8432A; }
+.icon-p { width: 64px; height: 64px; color: #7A5512; }
+.pillar { background: #FBF8F2; border-top: 8px solid #A8432A; border-radius: 0 0 16px 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px; flex: 1; align-items: center; }
+.chip { background: #EADFCB; border-radius: 12px; padding: 10px 20px; font-size: 24px; font-weight: 500; text-align: center; }
+.big { font-family: 'Noto Serif TC', Georgia, serif; font-size: 240px; font-weight: 700; line-height: 1.1; color: #F5EFE4; }
+.statement { font-family: 'Noto Serif TC', Georgia, serif; font-size: 64px; font-weight: 700; line-height: 1.3; color: #F5EFE4; }
+.statement-sub { font-size: 44px; line-height: 1.4; color: #F5EFE4; }
+table { font-size: 32px; color: #2A1D15; width: 1664px; }
+.progress { position: absolute; left: 1192px; top: 128px; width: 600px; display: flex; justify-content: flex-end; gap: 12px; }
+.step { font-size: 24px; padding: 8px 20px; border-radius: 24px; background: #EADFCB; color: #5C4A3D; }
+.step-on { font-size: 24px; padding: 8px 20px; border-radius: 24px; background: #2A1D15; color: #F5EFE4; font-weight: 700; }
+.spacer { flex: 1; }
+.takeaway { display: flex; align-items: center; gap: 24px; background: #2A1D15; border-radius: 16px; padding: 24px 32px; }
+.tk-label { font-size: 24px; font-weight: 700; background: #D9A441; color: #2A1D15; padding: 6px 16px; border-radius: 8px; white-space: nowrap; }
+.tk-text { font-size: 32px; font-weight: 700; color: #F5EFE4; }
+.qbig { font-family: 'Noto Serif TC', Georgia, serif; font-size: 120px; font-weight: 700; line-height: 1.2; color: #2A1D15; }
+.stepcard { background: #FBF8F2; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 12px; flex: 1; align-items: center; }
+.circle-num { width: 88px; height: 88px; border-radius: 44px; background: #A8432A; color: #F5EFE4; display: flex; align-items: center; justify-content: center; }
+.circle-num-b { width: 88px; height: 88px; border-radius: 44px; background: #D9A441; color: #2A1D15; display: flex; align-items: center; justify-content: center; }
+.circle-num-d { width: 88px; height: 88px; border-radius: 44px; background: #2A1D15; color: #F5EFE4; display: flex; align-items: center; justify-content: center; }
+.cn-text { font-size: 44px; font-weight: 700; }
+.arrow { width: 72px; height: 40px; background: #D8CBB4; }
+.term { font-family: 'Noto Serif TC', Georgia, serif; font-size: 64px; font-weight: 700; line-height: 1.2; color: #A8432A; }
+.person { border-radius: 16px; padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 1; }
+.p-heir { background: #2A1D15; color: #F5EFE4; }
+.p-other { background: #EADFCB; color: #2A1D15; }
+.stair { border-radius: 16px 16px 0 0; padding: 28px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.rank-tag { font-size: 24px; font-weight: 700; }
+.n-rukai { background: #A8432A; color: #F5EFE4; }
+.fragment { opacity: 0; transition: opacity 500ms ease; }
+.fragment.visible { opacity: 1; }
+.caps { display: flex; flex-direction: column; gap: 28px; flex: 1; }
+.cap { font-size: 32px; line-height: 1.5; color: #5C4A3D; }
+.cap.current-fragment { color: #2A1D15; font-weight: 700; }
+.cap-lead { font-size: 32px; line-height: 1.5; color: #2A1D15; border-left: 6px solid #A8432A; padding: 0 0 0 20px; }
+.gloss { position: absolute; box-sizing: border-box; background: #2A1D15; color: #F5EFE4; border-radius: 16px; padding: 16px 24px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 12px 32px rgba(42,29,21,0.25); }
+.gloss-ochre { position: absolute; box-sizing: border-box; background: #D9A441; color: #2A1D15; border-radius: 16px; padding: 16px 24px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 12px 32px rgba(42,29,21,0.25); }
+.gloss.fragment { opacity: 0; transform: translateY(12px); transition: opacity 400ms ease, transform 400ms ease; }
+.gloss.fragment.visible { opacity: 1; transform: translateY(0px); }
+.gloss-ochre.fragment { opacity: 0; transform: translateY(12px); transition: opacity 400ms ease, transform 400ms ease; }
+.gloss-ochre.fragment.visible { opacity: 1; transform: translateY(0px); }
+.gloss-term { font-size: 28px; font-weight: 700; line-height: 1.3; }
+.gloss-def { font-size: 24px; line-height: 1.45; }
+
+/* ---- player ---- */
+html, body { margin: 0; height: 100%; background: #1E150F; overflow: hidden; font-family: 'Noto Sans TC', Arial, sans-serif; }
+* { box-sizing: border-box; }
+#viewport { position: absolute; left: 0; top: 0; right: 0; bottom: 56px; overflow: hidden; cursor: pointer; }
+body.notes-on #viewport { bottom: calc(56px + 30vh); }
+#stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+#stage > section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidden; }
+#stage > section.off { display: none !important; }
+#stage h1, #stage h2, #stage h3, #stage p { margin: 0; }
+#stage aside { display: none; }
+#stage table { border-collapse: collapse; }
+#stage th, #stage td { padding: 0.35em 0.6em; text-align: left; border-bottom: 2px solid #D8CBB4; }
+#stage th { font-weight: 700; }
+x-icon { display: inline-block; }
+x-icon svg { width: 100%; height: 100%; display: block; }
+x-shape { display: inline-block; }
+svg.xconn { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+#bar { position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: #2A1D15; color: #F5EFE4; display: flex; align-items: center; gap: 8px; padding: 0 16px; font-size: 15px; }
+#bar button { background: #3B2A1F; color: #F5EFE4; border: 1px solid #5C4A3D; border-radius: 8px; height: 36px; min-width: 40px; padding: 0 12px; font: inherit; cursor: pointer; }
+#bar button:hover { background: #4A3628; }
+#bar button[aria-pressed="true"] { background: #D9A441; color: #2A1D15; border-color: #D9A441; }
+#count { min-width: 84px; text-align: center; font-variant-numeric: tabular-nums; }
+#stitle { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #EADFCB; }
+#progress { position: absolute; left: 0; bottom: 56px; height: 4px; background: #D9A441; transition: width 300ms ease; }
+#notes { display: none; position: absolute; left: 0; right: 0; bottom: 56px; height: 30vh; background: #F5EFE4; color: #2A1D15; overflow-y: auto; padding: 20px 28px; font-size: 18px; line-height: 1.8; border-top: 4px solid #A8432A; }
+body.notes-on #notes { display: block; }
+#notes h4 { margin: 0 0 8px; font-size: 14px; letter-spacing: 2px; color: #A8432A; }
+#hint { color: #EADFCB; font-size: 13px; opacity: .75; margin-right: 8px; }
+@media (max-width: 700px) { #stitle, #hint { display: none; } }
+</style>
+</head>
+<body>
+<div id="viewport"><div id="stage">
+<section id="cover" class="dark cover">
+<svg aria-label="三層金字塔，象徵階層社會" style="position:absolute; left:1180px; top:300px; width:600px; height:520px" width="600" height="520" viewBox="0 0 600 520"><polygon points="300,0 392,160 208,160" fill="#A8432A"/><polygon points="200,174 400,174 492,334 108,334" fill="#D9A441"/><polygon points="100,348 500,348 600,520 0,520" fill="#5C4A3D"/></svg>
+<div class="head" style="width:1000px; gap:24px">
+<p class="eyebrow-light">《臺灣原住民的社會與文化》第十三章　導讀</p>
+<h1 class="title">魯凱與排灣的<br>階層社會</h1>
+<p class="sub">貴族怎麼來？權力靠什麼維持？</p>
+</div>
+<p class="names">報告人：黃楷媜・李佳欣</p>
+<aside>各位老師、同學好，我們今天導讀的是《臺灣原住民的社會與文化》第十三章〈魯凱與排灣的階層社會〉。在臺灣原住民族當中，一般認為多數族群的社會地位主要取決於年齡、能力或個人成就，社會結構相對平權；魯凱與排灣則不同，兩族都有世襲的貴族與平民之分。本章要處理的核心問題是：這種階層差異是如何形成的，又是透過哪些制度得以穩定延續。我們的報告分成兩個部分：前半由我說明魯凱族的家宅繼承與階級制度，以及排灣族的主要社會特徵；後半由李佳欣說明排灣族以土地為基礎的「團」制度，並做全章的總結。</aside>
+</section>
+<section id="map">
+<svg aria-label="臺灣南部示意地圖：魯凱族在北側山區（霧臺、好茶）與臺東大南，排灣族在中央山脈南段至恆春半島" style="position:absolute; left:320px; top:240px; width:400px; height:710px" width="400" height="710" viewBox="0 0 400 710"><polygon points="289,20 329,50 375,78 348,110 351,160 306,280 284,380 262,460 220,530 174,610 170,640 165,700 143,694 137,670 115,606 92,590 59,560 27,480 27,440 37,404 46,330 79,270 101,230 128,180 174,110 210,70 265,44" fill="#EADFCB" stroke="#C9B89C" stroke-width="3" stroke-linejoin="round"/><polygon points="119,550 174,544 192,570 177,620 165,670 146,680 134,640 115,600" fill="#D9A441"/><polygon points="123,490 159,490 170,536 137,540" fill="#A8432A"/><line x1="160" y1="510" x2="390" y2="470" stroke="#5C4A3D" stroke-width="2"/><line x1="198" y1="520" x2="390" y2="470" stroke="#5C4A3D" stroke-width="2"/><line x1="168" y1="630" x2="390" y2="640" stroke="#5C4A3D" stroke-width="2"/><circle cx="198" cy="520" r="10" fill="#A8432A" stroke="#F5EFE4" stroke-width="3"/></svg>
+<div class="head">
+<p class="eyebrow">開場・分布</p>
+<h2>兩族住在哪裡？</h2>
+</div>
+<p class="lab t-rukai" style="left:720px; top:684px; width:200px">魯凱族</p>
+<p class="lab t-paiwan" style="left:720px; top:854px; width:200px">排灣族</p>
+<p class="note" style="position:absolute; left:128px; top:900px; width:400px">＊位置為示意</p>
+<div style="position:absolute; left:960px; top:280px; width:832px; display:flex; flex-direction:column; gap:32px">
+<div class="card">
+<h3 class="t-rukai">魯凱族</h3>
+<p class="body">屏東 霧臺・好茶　｜　臺東 大南</p>
+<p class="note">以家宅、家氏為親屬核心</p>
+</div>
+<div class="card">
+<h3 class="t-paiwan">排灣族</h3>
+<div class="row">
+<div class="stat"><p class="num">11</p><p class="lbl">鄉（屏東 8＋臺東 3）</p></div>
+<div class="stat"><p class="num">76</p><p class="lbl">個舊社</p></div>
+<div class="stat"><p class="num">≈7 萬</p><p class="lbl">人口</p></div>
+</div>
+<p class="note">中央山脈南段 → 恆春半島（人口為本書資料）</p>
+</div>
+</div>
+<aside>首先說明兩族的地理分布。魯凱族居住在臺灣南部，文中提到的部落包括屏東霧臺鄉的霧臺、好茶，以及臺東的大南。排灣族則分布在中央山脈南段的山地，並向東南延伸到山麓與海岸地帶：大約自北緯二十三度略南的南北大武山區、大樹林山、牡丹山，一直延伸到恆春半島。依本書的資料，排灣族分屬屏東縣八個鄉與臺東縣三個鄉，約包括舊社單位七十六個，人口近七萬人。兩族在地理上相鄰，社會制度也有許多相似之處，本章因此將兩族並列討論。</aside>
+</section>
+<section id="pillars">
+<div class="head">
+<p class="eyebrow">開場・全章主軸</p>
+<h2>階層社會的四根支柱</h2>
+</div>
+<div style="display:flex; flex-direction:column; gap:0">
+<p class="band" style="text-align:center; border-radius:16px 16px 0 0">階層化社會 → 酋長型社會（chiefdom society）</p>
+<div class="row" style="padding:24px 0 0 0">
+<div class="pillar"><x-icon name="Users" class="icon-r"></x-icon><h3>親屬</h3><p class="body" style="text-align:center">長嗣繼承<br>本家／分家</p></div>
+<div class="pillar"><x-icon name="Home" class="icon-r"></x-icon><h3>土地</h3><p class="body" style="text-align:center">土地<br>屬於貴族</p></div>
+<div class="pillar"><x-icon name="Trust" class="icon-r"></x-icon><h3>政治</h3><p class="body" style="text-align:center">頭目／團主<br>掌權</p></div>
+<div class="pillar"><x-icon name="Star" class="icon-r"></x-icon><h3>宗教</h3><p class="body" style="text-align:center">起源神話<br>司祭層級</p></div>
+</div>
+</div>
+<p class="note" style="text-align:center">四者互相配合 → 貴族的地位可以穩定延續</p>
+<aside>在進入兩族的細節之前，先說明本章的整體架構。作者認為，魯凱與排灣的階層制度並不是由單一因素決定，而是由四個面向相互支撐。第一是親屬制度：透過長嗣繼承與本家、分家的區分，家系之間形成高低之別。第二是土地與經濟：土地掌握在貴族手中，貴族並擁有收取租賦的權利。第三是政治：部落的祭儀、行政與對外事務，由頭目或團主主導。第四是宗教：各家頭目的起源神話與司祭的層級，為階層的存在提供了合理化的基礎。這四個面向彼此配合，構成作者所說的「酋長型社會」。接下來的內容，都可以放回這四個面向來理解。</aside>
+</section>
+<section id="house">
+<div class="head">
+<p class="eyebrow">A・魯凱族｜家宅與繼承</p>
+<h2>一間家屋，由誰承繼？</h2>
+</div>
+<div class="row" style="gap:64px">
+<div class="stage" style="width:1000px; height:620px">
+<div class="node n-paper" style="left:300px; top:0px; width:400px; height:130px"><p class="node-title">家屋</p><p class="node-sub">vakua katangana｜父母＋未婚子女</p></div>
+<x-connector class="conn fragment" data-fragment-index="1" x1="500" y1="130" x2="150" y2="230" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="1" x1="500" y1="130" x2="500" y2="230" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="1" x1="500" y1="130" x2="850" y2="230" head="end"></x-connector>
+<div class="node n-light fragment" data-fragment-index="1" style="left:0px; top:230px; width:300px; height:110px"><p class="node-title">長子</p></div>
+<div class="node n-light fragment" data-fragment-index="1" style="left:350px; top:230px; width:300px; height:110px"><p class="node-title">次子</p></div>
+<div class="node n-light fragment" data-fragment-index="1" style="left:700px; top:230px; width:300px; height:110px"><p class="node-title">女兒</p></div>
+<div class="node n-dark fragment" data-fragment-index="2" style="left:0px; top:230px; width:300px; height:110px"><p class="node-title">長子・承家</p></div>
+<x-connector class="conn fragment" data-fragment-index="3" x1="150" y1="340" x2="150" y2="470" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="3" x1="500" y1="340" x2="500" y2="470" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="3" x1="850" y1="340" x2="850" y2="470" head="end"></x-connector>
+<div class="node n-rukai fragment" data-fragment-index="3" style="left:0px; top:470px; width:300px; height:150px"><p class="node-title">本家</p><p class="node-sub">留守原家屋・直系</p></div>
+<div class="node n-light fragment" data-fragment-index="3" style="left:350px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
+<div class="node n-light fragment" data-fragment-index="3" style="left:700px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
+</div>
+<div class="caps">
+<p class="cap-lead">家屋是魯凱親屬組織的基本單位，由一對夫婦與其未婚子女構成。</p>
+<p class="cap fragment" data-fragment-index="1">① 子女同出一個家屋，但家屋原則上只由一人承繼。</p>
+<p class="cap fragment" data-fragment-index="2">② 長子承家；無男嗣時由長女承家，即「偏重父系的雙系繼嗣」。</p>
+<p class="cap fragment" data-fragment-index="3">③ 其餘子女分出另立家氏；分家與本家仍維持系統關係，形成階序。</p>
+</div>
+</div>
+<aside>（開場）魯凱的親屬組織以家宅、家氏為基本要素。一個家屋稱為 vakua katangana，由一對夫婦和他們的未婚子女組成。
+（按一下）同一個家屋通常有好幾個子女，但原則上只由一個人承繼。我們用一個例子來看：假設父親是貴族，家裡有三個孩子。
+（按一下）第一種情況是兩男一女，出生順序是姊姊、哥哥、弟弟。承家的是哥哥，也就是長子。姊姊雖然最早出生，但魯凱偏重父系，有男嗣的時候由長子承家。第二種情況是三個都是女兒。這時沒有男嗣，就由長女承家。文章把這種原則稱為「偏重父系的雙系繼嗣」：父系優先，但女性並沒有被排除在繼承之外。
+（按一下）承家的人留在原家屋，這一支就是本家。其他子女都要分出去另立家氏，成為分家：第一種情況是姊姊和弟弟，第二種情況是兩個妹妹。分家並沒有和本家斷絕關係，而是繼續維持系統上的連結，兩者之間因此有了先後、主從的階序。</aside>
+</section>
+<section id="lineage">
+<div class="head">
+<p class="eyebrow">A・魯凱族｜宗法分枝</p>
+<h2>從家的階序，到社會的階級</h2>
+</div>
+<div class="row" style="gap:56px">
+<div class="stage" style="width:1100px; height:600px">
+<div class="node n-dark" style="left:520px; top:0px; width:300px; height:110px"><p class="node-title">宗家</p></div>
+<x-connector class="conn fragment" data-fragment-index="1" x1="670" y1="110" x2="430" y2="210" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="1" x1="670" y1="110" x2="910" y2="210" head="end"></x-connector>
+<div class="node n-rukai fragment" data-fragment-index="1" style="left:300px; top:210px; width:260px; height:100px"><p class="node-body">第一代分家</p></div>
+<div class="node n-rukai fragment" data-fragment-index="1" style="left:780px; top:210px; width:260px; height:100px"><p class="node-body">第一代分家</p></div>
+<x-connector class="conn-dash fragment" data-fragment-index="2" x1="430" y1="310" x2="330" y2="420" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="2" x1="430" y1="310" x2="530" y2="420" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="2" x1="910" y1="310" x2="810" y2="420" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="2" x1="910" y1="310" x2="1010" y2="420" head="end"></x-connector>
+<div class="node n-light fragment" data-fragment-index="2" style="left:240px; top:420px; width:180px; height:100px"><p class="node-body">再分家</p></div>
+<div class="node n-light fragment" data-fragment-index="2" style="left:440px; top:420px; width:180px; height:100px"><p class="node-body">再分家</p></div>
+<div class="node n-light fragment" data-fragment-index="2" style="left:720px; top:420px; width:180px; height:100px"><p class="node-body">再分家</p></div>
+<div class="node n-light fragment" data-fragment-index="2" style="left:920px; top:420px; width:180px; height:100px"><p class="node-body">再分家</p></div>
+<x-connector class="conn fragment" data-fragment-index="3" x1="100" y1="60" x2="100" y2="500" head="end"></x-connector>
+<p class="lab fragment t-rukai" data-fragment-index="3" style="left:0px; top:0px; width:230px">近｜地位高</p>
+<p class="lab fragment" data-fragment-index="3" style="left:0px; top:520px; width:230px; color:#5C4A3D">遠｜地位低</p>
+</div>
+<div class="caps">
+<p class="cap-lead">分家不是脫離宗家，而是由宗家延伸出的支系。</p>
+<p class="cap fragment" data-fragment-index="1">① 第一代分家：與宗家血緣最近。</p>
+<p class="cap fragment" data-fragment-index="2">② 分家再分出，支系代代向外擴展。</p>
+<p class="cap fragment" data-fragment-index="3">③ 在階級中的地位，視其與宗家的親疏遠近而定。</p>
+<p class="cap fragment" data-fragment-index="4">④ 宗法分枝原則在經濟制度支持下，發展成明確的貴族制度。</p>
+</div>
+</div>
+<aside>（開場）上一頁只看了一代。分家不是脫離宗家，而是從宗家延伸出去的支系。延續剛才兩男一女的例子：哥哥承繼父親的家屋，這一支就是宗家。
+（按一下）弟弟分出去另立家氏，這是第一代分家。他和宗家的關係最近，因為他和宗家的家長是親兄弟。
+（按一下）到了下一代，弟弟的家屋同樣只由他的長子承繼，其他孩子再分出去，成為再分家。這些再分家的家長和宗家的家長是堂兄弟，離宗家又遠了一層。文章說魯凱的世系組織，就是從有姓氏的家族單位這樣一代一代繁衍出來的。
+（按一下）所以一個人在階級中的位置，要看他和宗家的親疏遠近。依照這個原則推下去，同樣出身於這個貴族家庭，宗家的承家人地位最高，弟弟這一支次之，弟弟分出去的子孫又再次之。
+（按一下）作者的論點是：明顯的貴族制度，正是建立在這種宗法分枝原則上，再得到經濟制度的支持，才發展出來的。下一頁會看到，各部落最後分成的階級數並不相同。</aside>
+</section>
+<section id="rank">
+<div class="head">
+<p class="eyebrow">A・魯凱族</p>
+<h2>階級分成幾層？</h2>
+</div>
+<div class="row" style="gap:96px; height:420px">
+<div class="pyr">
+<div class="bar" style="width:280px; background:#A8432A; color:#F5EFE4"><p class="bar-text">貴族</p></div>
+<div class="bar" style="width:640px; background:#D8CBB4"><p class="bar-text">平民</p></div>
+<h3 style="padding:12px 0 0 0">霧臺｜2 級</h3>
+</div>
+<div class="pyr">
+<div class="bar" style="width:280px; background:#A8432A; color:#F5EFE4"><p class="bar-text">貴族</p></div>
+<div class="bar" style="width:460px; background:#D9A441"><p class="bar-text">alapulua</p></div>
+<div class="bar" style="width:640px; background:#D8CBB4"><p class="bar-text">平民</p></div>
+<h3 style="padding:12px 0 0 0">大南｜3 級</h3>
+</div>
+</div>
+<p class="band" style="text-align:center">地位怎麼定？→ 看和宗家的親疏遠近</p>
+<aside>在宗法分枝的基礎上，魯凱各部落發展出來的階級數並不一致。以霧臺為例，社會分為貴族與平民兩級；大南則分為貴族、平民，以及介於兩者之間的 alapulua，共三級。文章對 alapulua 沒有進一步的說明，我們只能確定它是位於貴族與平民之間的一個階層。雖然層數不同，衡量一個人在階級中位置的原則卻是一致的，也就是前一頁所說的，看他與宗家關係的親疏遠近。依照這個原則，宗家的承家人位於最上層；隨著分家一代代向外分出，後代與宗家的距離越來越遠，在階級中的位置也隨之降低。</aside>
+</section>
+<section id="power">
+<div class="head">
+<p class="eyebrow">A・魯凱族</p>
+<h2>貴族的權力從哪來？</h2>
+</div>
+<div class="row">
+<div class="card" style="align-items:center"><x-icon name="Star" class="icon-r"></x-icon><h3>祭儀</h3><p class="body" style="text-align:center">主導祭典</p></div>
+<div class="card" style="align-items:center"><x-icon name="Settings" class="icon-r"></x-icon><h3>行政</h3><p class="body" style="text-align:center">掌管部落事務</p></div>
+<div class="card" style="align-items:center"><x-icon name="Chat" class="icon-r"></x-icon><h3>大會</h3><p class="body" style="text-align:center">握有主要發言權</p></div>
+<div class="card" style="align-items:center"><x-icon name="Verified" class="icon-r"></x-icon><h3>象徵物</h3><p class="body" style="text-align:center">服飾、百合花飾</p></div>
+</div>
+<p class="band" style="text-align:center">權威集中在少數貴族家系 —— 排灣也是如此</p>
+<aside>接著看貴族的權力如何運作。魯凱族以完全自治的地域單位組成部落，可能是一個集中的聚落，也可能由若干毗鄰的聚落聯合而成。實際上，多數部落內有兩個以上的地主頭人系統，共同組成一個多元、複合的政治經濟與聯合防衛的部落。部落內以最先進入的頭人為主，但後來的頭人如果勢力強大，也可能取代他的地位。貴族階級的領導地位，具體表現在三個場合：祭儀與行政事務都由頭人階級掌握指揮；即使是由部落民共同組成的大會，主要的發言權仍在頭人階級手中。此外，貴族還透過專屬於貴族個別所有的象徵物，例如特定的服飾與百合花飾，使他們的地位在日常生活中不斷被展現、被確認。作者在這一段的小結是：嚴格的階層原則與經濟上的再分配特質相結合，構成這套政治制度的結構基礎；權威因此集中到少數貴族家系，而偏父系親屬組織嚴整的階序性，又進一步鞏固了他們的社會地位。作者也指出，這種情況同樣見於排灣族。</aside>
+</section>
+<section id="features">
+<div class="head">
+<p class="eyebrow-b">A・排灣族概觀</p>
+<h2>排灣的四大社會特徵</h2>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:32px">
+<div class="card"><p class="num">01</p><h3>封建階級 × 宗法制度</h3><p class="note">貴族／平民分明</p></div>
+<div class="card"><p class="num">02</p><h3>長嗣繼承、餘嗣分出</h3><p class="note">不分男女，由長嗣當家</p></div>
+<div class="card"><p class="num">03</p><h3>頭目制 × 宗法交織</h3><p class="note">讓社會制度更複雜</p></div>
+<div class="card"><p class="num">04</p><h3>男女平權的血親主義</h3><p class="note">cognatic principle</p></div>
+</div>
+<aside>接下來看排灣族。作者歸納排灣社會文化最重要的特徵有四個層面。第一，是封建階級與宗法制度。第二，排灣親族組織中的親系法則既不是父系，也不是母系，而是建立在長系繼嗣與旁系分出的家氏系統上，作者稱之為雙嗣合併家系制度，呈現出兩性平權的長系中心社會。第三，封建頭目制度與宗法制度相互交織，使社會制度更為複雜。第四，呈現出男女平權的血親主義，也就是 cognatic principle，以及以家宅為中心的長系承家原則。用前面的例子來對照：同樣是姊姊、哥哥、弟弟三個孩子，在魯凱由哥哥承家；在排灣則由最先出生的姊姊承家，因為排灣的承家不分男女，其餘子女分出。對排灣人來說，家是最基本、也最重要的社會單位：家庭成員、家名、家屋、家屋所在地、家系地位與特權，結合成一個整體。本家與分支系統由家宅系統發展而成，並有一個直系中心；越接近直系，家系地位越高，因而形成階級化的宗支組織。不過，排灣的階層並不只靠親屬制度維持。接下來請李佳欣說明土地在其中所扮演的關鍵角色。</aside>
+</section>
+<section id="land">
+<div class="head">
+<p class="eyebrow-b">B・排灣族｜土地與「團」</p>
+<h2>平民為什麼要依附貴族？</h2>
+</div>
+<div class="row" style="gap:64px">
+<div class="stage" style="width:1000px; height:620px">
+<div class="node n-ochre" style="left:24px; top:250px; width:952px; height:346px; justify-content:flex-end"><p class="node-sub" style="font-weight:700">貴族擁有的耕地與宅地</p></div>
+<div class="node n-dark" style="left:350px; top:24px; width:300px; height:130px"><p class="node-title">貴族</p><p class="node-sub">擁有土地</p></div>
+<div class="node n-light fragment" data-fragment-index="1" style="left:24px; top:24px; width:280px; height:130px"><p class="node-title">平民</p><p class="node-sub">沒有土地</p></div>
+<div class="node n-light fragment" data-fragment-index="1" style="left:696px; top:24px; width:280px; height:130px"><p class="node-title">平民</p><p class="node-sub">沒有土地</p></div>
+<x-connector class="conn fragment" data-fragment-index="2" x1="164" y1="154" x2="210" y2="300" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="2" x1="836" y1="154" x2="790" y2="300" head="end"></x-connector>
+<div class="node n-paper fragment" data-fragment-index="2" style="left:90px; top:300px; width:260px; height:130px"><p class="node-body">建屋居住</p><p class="node-sub">替貴族耕種</p></div>
+<div class="node n-paper fragment" data-fragment-index="2" style="left:650px; top:300px; width:260px; height:130px"><p class="node-body">建屋居住</p><p class="node-sub">替貴族耕種</p></div>
+<div class="fragment" data-fragment-index="3" style="position:absolute; left:0px; top:0px; width:1000px; height:620px; box-sizing:border-box; border:4px dashed #2A1D15; border-radius:24px"></div>
+<p class="fragment" data-fragment-index="3" style="position:absolute; left:340px; top:440px; width:320px; background:#2A1D15; color:#F5EFE4; border-radius:12px; padding:12px 20px; font-size:32px; font-weight:700; text-align:center; box-sizing:border-box">＝ 一個「團」</p>
+</div>
+<div class="caps">
+<p class="cap-lead">排灣以部落為政治單位；支撐階層最重要的物質基礎是土地。</p>
+<p class="cap fragment" data-fragment-index="1">① 所有耕地、宅地皆屬於貴族，平民沒有土地。</p>
+<p class="cap fragment" data-fragment-index="2">② 平民須依附某一貴族，以替其耕種為先決條件，取得建屋居住權。</p>
+<p class="cap fragment" data-fragment-index="3">③ 這種由宅地與耕地形成的地緣組織，林衡立稱為「團」。</p>
+</div>
+</div>
+<aside>（開場）謝謝楷媜。排灣族以部落為政治單位，而支撐排灣階層制度最重要的物質基礎是土地。畫面上是一家貴族，以及他所擁有的耕地與宅地。
+（按一下）在排灣社會中，所有的耕地和宅地都屬於貴族；由於貴族擁有土地，平民則沒有。
+（按一下）因此平民若要取得生活資源，大多必須依附某一家貴族，在他的土地上建屋居住。以一戶平民家庭為例：他們要在部落裡蓋房子，先決條件是替擁有這塊土地的貴族耕種；只有在這家貴族的土地已經無地可耕時，才可以改替其他貴族耕種、繳納賦稅。
+（按一下）這種在一個宅地與耕地上所產生的地緣組織，學者林衡立稱為「團」。也就是說，排灣的貴族與平民之間，不只是身分上的差別，更是一種以土地為核心的支配與依附關係。</aside>
+</section>
+<section id="tuan">
+<div class="head">
+<p class="eyebrow-b">B・排灣族｜「團」的內部結構</p>
+<h2>團主與團民之間的權利與義務</h2>
+</div>
+<div class="row" style="gap:56px">
+<div class="stage" style="width:1000px; height:620px">
+<div class="node n-dark" style="left:0px; top:200px; width:300px; height:200px"><p class="node-title">團主</p><p class="node-sub">貴族</p></div>
+<div class="node n-light" style="left:700px; top:200px; width:300px; height:200px"><p class="node-title">團民</p><p class="node-sub">出生・婚姻・遷入而加入</p></div>
+<x-connector class="conn fragment" data-fragment-index="1" x1="300" y1="250" x2="700" y2="250" head="end"></x-connector>
+<p class="lab fragment" data-fragment-index="1" style="left:310px; top:150px; width:380px; text-align:center">徵稅・施行公務<br>保護團民</p>
+<x-connector class="conn fragment" data-fragment-index="2" x1="700" y1="350" x2="300" y2="350" head="end"></x-connector>
+<p class="lab fragment" data-fragment-index="2" style="left:310px; top:366px; width:380px; text-align:center">繳稅・服役・效忠</p>
+<x-connector class="conn-dash fragment" data-fragment-index="3" x1="150" y1="400" x2="350" y2="545" route="vh" head="end"></x-connector>
+<div class="node n-ochre" style="left:350px; top:470px; width:400px; height:150px"><p class="node-title">kalaingan</p><p class="node-sub">團主幕僚・行政的實際執行者</p></div>
+<x-connector class="conn-dash fragment" data-fragment-index="4" x1="850" y1="200" x2="850" y2="120" head="end"></x-connector>
+<div class="node n-paper fragment" data-fragment-index="4" style="left:700px; top:0px; width:300px; height:120px"><p class="node-body">逃往他處？</p><p class="node-sub">未必成功</p></div>
+<x-connector class="conn-dash fragment" data-fragment-index="4" x1="150" y1="200" x2="700" y2="60" route="vh" head="none"></x-connector>
+<p class="lab fragment" data-fragment-index="4" style="left:330px; top:8px; width:300px; text-align:center; color:#7A5512">團主之間多有聯姻</p>
+</div>
+<div class="caps" style="gap:20px">
+<p class="cap-lead" style="font-size:28px">團由團主、團民與團主幕僚組成；平民因出生、婚姻或遷入而成為團民。</p>
+<p class="cap fragment" data-fragment-index="1" style="font-size:28px">① 團主：有徵稅、施行公務的權利，也有保護團民的義務。</p>
+<p class="cap fragment" data-fragment-index="2" style="font-size:28px">② 團民：有繳稅、服役與效忠的義務。</p>
+<p class="cap fragment" data-fragment-index="3" style="font-size:28px">③ kalaingan 代收各稅、調解糾紛、代理團主出席部落會議。</p>
+<p class="cap fragment" data-fragment-index="4" style="font-size:28px">④ 團民無法推翻團主，只能逃亡；但團主間多有聯姻，逃亡未必成功。</p>
+</div>
+</div>
+<aside>（開場）接下來看團的內部結構。畫面上是構成團的三個要素：團主、團民與團主幕僚 kalaingan。附屬於某一貴族的平民，可能因為出生在這個團、因為婚姻關係，或是遷入，而成為該團的一員。延續剛才的例子，那戶依附貴族、在他土地上建屋耕種的平民家庭，就成為這個團的團民。
+（按一下）團主與團民之間各有權利與義務。一般而言，團主有徵稅、施行公務的權利，同時也有保護團民的義務。
+（按一下）團民則有繳稅、服役與效忠的義務。文章在描述這段關係時，強調的是雙方各有權利與義務，而不只是單方面的支配；但雙方的地位顯然並不對等。
+（按一下）每個團主家中有一位團主幕僚，稱為 kalaingan。他替團主代收各項稅收，在團內負責調解糾紛，也可以代理團主出席部落會議、處理團際事務。因此，kalaingan 往往才是團內行政事務實際上的執行者。
+（按一下）那麼，如果團主濫用權力，團民可以怎麼辦？團民沒有推翻團主、另立團主的對象，唯一的方式是逃亡。但逃亡也不一定會成功，因為各團主之間事實上有聯姻關係，不會輕易因為團民而破壞彼此的關係。換言之，貴族之間的婚姻網絡，本身就是維繫這套階層秩序的力量。</aside>
+</section>
+<section id="tribe">
+<div class="head">
+<p class="eyebrow-b">B・部落與宗教</p>
+<h2>部落 ＝ 數個「團」</h2>
+</div>
+<div class="row" style="gap:48px">
+<div style="width:1000px; display:flex; flex-direction:column; gap:24px">
+<div style="border:4px solid #2A1D15; border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:24px">
+<h3>部落 kinayan</h3>
+<div class="row">
+<div class="card" style="background:#EADFCB; padding:24px; align-items:center"><p class="body" style="font-weight:700">團</p><div class="row" style="gap:12px"><p class="chip" style="background:#FBF8F2">聚落</p><p class="chip" style="background:#FBF8F2">聚落</p></div></div>
+<div class="card" style="background:#EADFCB; padding:24px; align-items:center"><p class="body" style="font-weight:700">團</p><div class="row" style="gap:12px"><p class="chip" style="background:#FBF8F2">聚落</p><p class="chip" style="background:#FBF8F2">聚落</p></div></div>
+<div class="card" style="background:#EADFCB; padding:24px; align-items:center"><p class="body" style="font-weight:700">團</p><div class="row" style="gap:12px"><p class="chip" style="background:#FBF8F2">聚落</p></div></div>
+</div>
+<p class="note">聚落 ＝ tavkavkan</p>
+</div>
+<p class="body">軍事、豐年祭 → 以「團」為單位</p>
+</div>
+<div style="flex:1; display:flex; flex-direction:column; gap:32px">
+<div class="card"><x-icon name="Users" class="icon-p"></x-icon><h3>部落會議</h3><p class="note">由選出的一位 kalaingan 協調：召開會議、執行決定、對外交涉</p></div>
+<div class="card"><x-icon name="Star" class="icon-p"></x-icon><h3>宗教也分層</h3><p class="note">司祭 parakare 人數 ≈ 團主數；每個司祭單位有一位女巫 pulingao</p></div>
+</div>
+</div>
+<aside>再把視角拉到部落的層次。<br>一般而言，軍事與豐年祭等活動，通常以團為基本單位；<br>一個團可以包括數個聚居區，而一個部落經常由數個團結合而成。在部落會議時，可以從幾位 kalaingan 之中推舉一位出來，協調平時各團之間的公共事務，召開並舉行部落會議、執行會議的決定，以及負責對外交涉。<br>這位 kalaingan 通常由很有政治行政能力、而且熟悉傳統習慣的人擔任；這個職位雖然不是世襲，但他的兒子受到他的影響，在社會關係上也有背景，所以日後也可能擔任這個職位。<br>在宗教方面，部落內依祭儀的種類，有幾位任務不同的司祭，稱為 parakare，例如負責重要的五年祭與農業祭儀的司祭。司祭常由頭人的旁系擔任，人數大致與團主的數目相同，每一個司祭單位又有一位女巫，稱為 pulingao。<br>換句話說，即使在宗教組織上，我們也可以看到排灣社會呈現出各種階序關係的結構原則。</aside>
+</section>
+<section id="favan">
+<div class="head">
+<p class="eyebrow-b">B・案例</p>
+<h2>筏灣社：一個部落，五個團主</h2>
+</div>
+<div class="row" style="gap:96px">
+<div class="stat" style="flex:none"><p class="num">11</p><p class="lbl">個聚落</p></div>
+<div class="stat" style="flex:none"><p class="num">5</p><p class="lbl">家貴族（團主）</p></div>
+</div>
+<div class="row">
+<div class="card-dark"><p class="body" style="font-weight:700">Taogadao</p><p class="card-note">最早到・權力最大・可代表全社｜4 個聚落</p></div>
+<div class="card"><p class="body" style="font-weight:700">Blingats</p><p class="note">五大團主之一</p></div>
+<div class="card"><p class="body" style="font-weight:700">Mavariu</p><p class="note">地位第二・部落會議在此・軍事由此出發</p></div>
+<div class="card"><p class="body" style="font-weight:700">Kaporo</p><p class="note">原非貴族，因婚姻升為貴族</p></div>
+<div class="card"><p class="body" style="font-weight:700">Talaolivak</p><p class="note">最小｜只有 1 個聚落</p></div>
+</div>
+<p class="note">資料：人類學家石磊對筏灣的研究</p>
+<aside>接下來以人類學家石磊所研究的筏灣，來看團主之間的關係。排灣人把部落稱為 kinayan，部落之中還有較小的聚落單位，稱為 tavkavkan。筏灣有十一個聚落，分屬五家貴族；最大的貴族 Taogadao 擁有四個聚落，最小的 Talaolivak 只有一個。這五家團主的地位並不相同。Taogadao 在傳說中是最先到達筏灣居住的家族，族長擁有最大的權力，甚至可以對外代表整個筏灣社。Mavariu 的地位僅次於 Taogadao，筏灣社的部落會議在這一家舉行，軍事行動一般也由這一家出發，有時還由他們供應武器。Kaporo 原本不是貴族，後來因為婚姻的關係而升為貴族。從整個系譜來看，各團主之間彼此都有婚姻關係。<br>這個例子說明了兩件事：<br>第一，貴族之間同樣有高低之分；<br>第二，婚姻是調整家族地位、並把各貴族家系連結在一起的重要機制。<br>另外，文章也提到，排灣的神話大部分在講述各個酋長或頭目家的起源，再加上一套頗為系統化的眾神，信仰因此為排灣階層化社會的存在，提供了一個合理化的基礎。</aside>
+</section>
+<section id="summary">
+<div class="head">
+<p class="eyebrow-b">B・總結</p>
+<h2>五股力量 → 酋長型社會</h2>
+</div>
+<div class="stage" style="height:620px">
+<div class="node n-paper" style="left:0px; top:0px; width:560px; height:100px"><p class="node-body">土地領土權 atunangan</p></div>
+<div class="node n-paper" style="left:0px; top:130px; width:560px; height:100px"><p class="node-body">租賦權 vadis</p></div>
+<div class="node n-paper" style="left:0px; top:260px; width:560px; height:100px"><p class="node-body">親屬的宗法階級</p></div>
+<div class="node n-paper" style="left:0px; top:390px; width:560px; height:100px"><p class="node-body">信仰的階級來源傳說</p></div>
+<div class="node n-paper" style="left:0px; top:520px; width:560px; height:100px"><p class="node-body">宗教的司祭層級</p></div>
+<x-connector class="conn" x1="560" y1="50" x2="1000" y2="310" head="end"></x-connector>
+<x-connector class="conn" x1="560" y1="180" x2="1000" y2="310" head="end"></x-connector>
+<x-connector class="conn" x1="560" y1="310" x2="1000" y2="310" head="end"></x-connector>
+<x-connector class="conn" x1="560" y1="440" x2="1000" y2="310" head="end"></x-connector>
+<x-connector class="conn" x1="560" y1="570" x2="1000" y2="310" head="end"></x-connector>
+<div class="node n-dark" style="left:1000px; top:130px; width:664px; height:360px"><p class="node-title">酋長型社會</p><p class="node-sub">chiefdom society</p><p class="node-body" style="padding:16px 0 0 0">政治權力＋土地<br>由少數貴族掌控<br>靠親屬制度代代延續</p></div>
+</div>
+<aside>最後總結本章的論點。經濟上的土地領土權 atunangan 與租賦權 vadis、親屬上的宗法階級法則、宗教信仰上關於階級來源的傳說，以及宗教組織上的司祭層級，與政治上的部落組織和貴族制度相互配合，呈現出內在相互關聯的社會組成原則，構成階層化的酋長型社會，也就是 chiefdom society 的主要基礎。在這種社會形式中，政治權力和生產工具中最重要的土地，都被社會中的某一個群體所控制；並且透過親屬制度與其他因素，使這個群體對政治與經濟的控制權，能夠持續而且穩定地繁衍下去。回到報告一開始的問題：魯凱與排灣的貴族之所以能代代維持他們的地位，並不是依靠單一制度，而是親屬、土地、政治與宗教這幾套制度彼此強化的結果。</aside>
+</section>
+<section id="compare">
+<div class="head">
+<p class="eyebrow-b">B・對照</p>
+<h2>魯凱 vs. 排灣</h2>
+</div>
+<table>
+<tr><th style="width:20%">　</th><th style="width:40%; color:#A8432A">魯凱</th><th style="width:40%; color:#7A5512">排灣</th></tr>
+<tr><td>繼承</td><td>長子繼承，無男嗣才由長女</td><td>長嗣繼承，不分男女</td></tr>
+<tr><td>親屬原則</td><td>偏重父系的雙系</td><td>男女平權的血親主義</td></tr>
+<tr><td>階級</td><td>霧臺 2 級／大南 3 級</td><td>貴族（團主）／平民</td></tr>
+<tr><td>權力基礎</td><td>宗家親疏＋象徵物</td><td>土地＋「團」的稅與勞役</td></tr>
+</table>
+<p class="band" style="text-align:center">共同點：親屬 × 土地 × 政治 × 宗教，互相強化</p>
+<aside>最後用一張表比較兩族。最主要的差異在繼承原則：魯凱偏重父系，由長子承家，沒有男嗣時才由長女承家；排灣則是長嗣繼承，不分男女，由最先出生的子女承家。在親屬原則上，魯凱是偏重父系的雙系繼嗣，排灣則是男女平權的血親主義。在階級劃分上，魯凱各部落不一，霧臺分二級、大南分三級；排灣則以擁有土地的貴族團主，和依附於團主的平民為主要區分。至於權力的基礎，魯凱強調與宗家的親疏，以及貴族專屬的象徵物；排灣則更明顯地建立在土地所有權，以及團主對團民的徵稅與勞役之上。儘管有這些差異，兩族的共同點在於：親屬、土地、政治與宗教相互強化，使貴族階層得以穩定延續。以上是我們的導讀，謝謝大家，也歡迎老師與同學提出問題。</aside>
+</section>
+</div></div>
+<div id="progress"></div>
+<div id="notes"><h4>講稿</h4><div id="notes-body"></div></div>
+<div id="bar">
+<button id="prev" aria-label="上一步">‹</button>
+<span id="count"></span>
+<button id="next" aria-label="下一步">›</button>
+<span id="stitle"></span>
+<span id="hint">→／空白鍵 下一步　← 上一步</span>
+<button id="notes-btn" aria-pressed="false">講稿 N</button>
+<button id="fs-btn">全螢幕 F</button>
+</div>
+<script>
+(function(){
+var stage=document.getElementById('stage');
+var slides=[].slice.call(stage.querySelectorAll(':scope > section'));
+var ICONS={
+Users:'<circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-7 7-7s7 3 7 7"/><circle cx="17" cy="9" r="3"/><path d="M17 14c3 0 5 2.5 5 6"/>',
+Home:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+Trust:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+Star:'<path d="M12 3l2.8 5.9 6.2.8-4.6 4.3 1.2 6.2L12 17.2 6.4 20.2l1.2-6.2L3 9.7l6.2-.8z"/>',
+Settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',
+Chat:'<path d="M4 5h16v11H9l-5 4z"/>',
+Verified:'<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
+Check:'<path d="M5 12l5 5 9-10"/>'
+};
+// icons
+[].forEach.call(stage.querySelectorAll('x-icon'),function(el){
+  var n=el.getAttribute('name');
+  el.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(ICONS[n]||ICONS.Star)+'</svg>';
+});
+// shapes
+[].forEach.call(stage.querySelectorAll('x-shape'),function(el){
+  var k=el.getAttribute('kind'); var cs=getComputedStyle(el); var bg=cs.backgroundColor;
+  el.style.background='transparent';
+  var p=k==='arrow-right'?'<polygon points="0,30 60,30 60,0 100,50 60,100 60,70 0,70"/>':'<rect width="100" height="100"/>';
+  el.innerHTML='<svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;display:block" fill="'+bg+'" aria-hidden="true">'+p+'</svg>';
+});
+// connectors
+var mid=0;
+[].forEach.call(stage.querySelectorAll('x-connector'),function(el){
+  var x1=+el.getAttribute('x1'),y1=+el.getAttribute('y1'),x2=+el.getAttribute('x2'),y2=+el.getAttribute('y2');
+  var route=el.getAttribute('route')||'straight', head=el.getAttribute('head')||'end';
+  var dashed=el.classList.contains('conn-dash');
+  var color=getComputedStyle(el).color;
+  var d;
+  if(route==='vh') d='M'+x1+' '+y1+' V'+y2+' H'+x2;
+  else if(route==='hv') d='M'+x1+' '+y1+' H'+x2+' V'+y2;
+  else d='M'+x1+' '+y1+' L'+x2+' '+y2;
+  var id='ah'+(mid++);
+  var ns='http://www.w3.org/2000/svg';
+  var svg=document.createElementNS(ns,'svg'); svg.setAttribute('class','xconn'+(el.classList.contains('fragment')?' fragment':'')); svg.setAttribute('aria-hidden','true');
+  if(el.hasAttribute('data-fragment-index')) svg.setAttribute('data-fragment-index',el.getAttribute('data-fragment-index'));
+  svg.innerHTML='<defs><marker id="'+id+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="'+color+'"/></marker></defs>'+
+    '<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="4"'+(dashed?' stroke-dasharray="12 9"':'')+(head!=='none'?' marker-end="url(#'+id+')"':'')+(head==='both'?' marker-start="url(#'+id+')"':'')+'/>';
+  el.parentNode.replaceChild(svg,el);
+});
+// fragments per slide, ordered by index then document order
+var frags=slides.map(function(s){
+  var list=[].slice.call(s.querySelectorAll('.fragment'));
+  var groups={},order=[];
+  list.forEach(function(f,i){
+    var k=f.hasAttribute('data-fragment-index')?('i'+f.getAttribute('data-fragment-index')):('d'+i);
+    if(!groups[k]){groups[k]=[];order.push({k:k,idx:f.hasAttribute('data-fragment-index')?+f.getAttribute('data-fragment-index'):null,pos:i});}
+    groups[k].push(f);
+  });
+  order.sort(function(a,b){
+    if(a.idx!==null&&b.idx!==null) return a.idx-b.idx||a.pos-b.pos;
+    if(a.idx!==null) return -1; if(b.idx!==null) return 1; return a.pos-b.pos;
+  });
+  return order.map(function(o){return groups[o.k];});
+});
+var cur=0, step=0;
+function setFrag(n){
+  frags[cur].forEach(function(g,i){g.forEach(function(f){
+    var v=i<n; f.classList.toggle('visible',v); f.classList.toggle('current-fragment',v&&i===n-1);
+    if(f.tagName.toLowerCase()==='svg'){ f.style.opacity=v?1:0; f.style.transition='opacity 500ms ease'; }
+  });});
+  step=n; ui();
+}
+function show(i,n){
+  cur=Math.max(0,Math.min(slides.length-1,i));
+  slides.forEach(function(s,k){s.classList.toggle('off',k!==cur);});
+  setFrag(n==='all'?frags[cur].length:(n||0));
+  try{ history.replaceState(null,'','#s'+(cur+1)); }catch(e){}
+}
+function next(){ if(step<frags[cur].length) setFrag(step+1); else if(cur<slides.length-1) show(cur+1,0); }
+function prev(){ if(step>0) setFrag(step-1); else if(cur>0) show(cur-1,'all'); }
+function ui(){
+  var s=slides[cur];
+  document.getElementById('count').textContent=(cur+1)+' / '+slides.length;
+  var t=s.querySelector('h2,h1,.qbig,.statement'); document.getElementById('stitle').textContent=t?t.textContent:'';
+  var total=frags[cur].length;
+  document.getElementById('progress').style.width=(((cur+(total?step/total:1))/slides.length)*100)+'%';
+  var a=s.querySelector('aside'); document.getElementById('notes-body').innerHTML=a?a.innerHTML.replace(/\n/g,'<br>'):'（本頁沒有講稿）';
+}
+function fit(){
+  var vp=document.getElementById('viewport'); var w=vp.clientWidth,h=vp.clientHeight;
+  var sc=Math.min(w/1920,h/1080); stage.style.transform='translate('+((w-1920*sc)/2)+'px,'+((h-1080*sc)/2)+'px) scale('+sc+')';
+}
+document.getElementById('next').onclick=function(e){e.stopPropagation();next();};
+document.getElementById('prev').onclick=function(e){e.stopPropagation();prev();};
+var nb=document.getElementById('notes-btn');
+function toggleNotes(){ var on=document.body.classList.toggle('notes-on'); nb.setAttribute('aria-pressed',on?'true':'false'); fit(); }
+nb.onclick=function(e){e.stopPropagation();toggleNotes();};
+function fs(){ try{ if(document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function(){}); }catch(e){} }
+document.getElementById('fs-btn').onclick=function(e){e.stopPropagation();fs();};
+document.getElementById('viewport').addEventListener('click',function(e){ if(e.clientX<this.clientWidth*0.25) prev(); else next(); });
+document.addEventListener('keydown',function(e){
+  var k=e.key;
+  if(k==='ArrowRight'||k===' '||k==='PageDown'||k==='Enter'){e.preventDefault();next();}
+  else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){e.preventDefault();prev();}
+  else if(k==='Home'){show(0,0);} else if(k==='End'){show(slides.length-1,'all');}
+  else if(k==='n'||k==='N'){toggleNotes();} else if(k==='f'||k==='F'){fs();}
+});
+var tx=null; document.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+document.addEventListener('touchend',function(e){ if(tx===null)return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50){ dx<0?next():prev(); } tx=null; });
+window.addEventListener('resize',fit); document.addEventListener('fullscreenchange',fit);
+var m=/^#s(\d+)$/.exec(location.hash); show(m?(+m[1]-1):0,0); fit();
+window.addEventListener('hashchange',function(){ var m=/^#s(\d+)$/.exec(location.hash); if(m&&+m[1]-1!==cur) show(+m[1]-1,0); });
+})();
+</script>
+</body>
+</html>
