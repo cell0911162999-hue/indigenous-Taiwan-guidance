@@ -107,6 +107,11 @@ table { font-size: 32px; color: #2A1D15; width: 1664px; }
 .gloss-ochre.fragment.visible { opacity: 1; transform: translateY(0px); }
 .gloss-term { font-size: 28px; font-weight: 700; line-height: 1.3; }
 .gloss-def { font-size: 24px; line-height: 1.45; }
+.case-pick { position: absolute; right: 128px; top: 160px; display: flex; align-items: center; gap: 16px; z-index: 2; }
+.case-label { font-size: 24px; font-weight: 700; letter-spacing: 4px; color: #5C4A3D; }
+.case-btn { font: inherit; font-size: 28px; font-weight: 700; padding: 14px 32px; border-radius: 40px; border: 3px solid #A8432A; background: #FBF8F2; color: #A8432A; cursor: pointer; }
+.case-btn[aria-pressed="true"] { background: #A8432A; color: #F5EFE4; }
+section[data-case="a"] [data-case="b"], section[data-case="b"] [data-case="a"] { display: none; }
 .card-diff { position: relative; background: #F3E2B8; border: 4px solid #D9A441; padding: 32px; }
 .legend-swatch { display: inline-block; width: 28px; height: 28px; border-radius: 6px; background: #F3E2B8; border: 4px solid #D9A441; }
 
@@ -197,7 +202,8 @@ body.notes-on #notes { display: block; }
 <p class="note" style="text-align:center">四者互相配合 → 貴族的地位可以穩定延續</p>
 <aside>在進入兩族的細節之前，先說明本章的整體架構。作者認為，魯凱與排灣的階層制度並不是由單一因素決定，而是由四個面向相互支撐。第一是親屬制度：透過長嗣繼承與本家、分家的區分，家系之間形成高低之別。第二是土地與經濟：土地掌握在貴族手中，貴族並擁有收取租賦的權利。第三是政治：部落的祭儀、行政與對外事務，由頭目或團主主導。第四是宗教：各家頭目的起源神話與司祭的層級，為階層的存在提供了合理化的基礎。這四個面向彼此配合，構成作者所說的「酋長型社會」。接下來的內容，都可以放回這四個面向來理解。</aside>
 </section>
-<section id="house">
+<section id="house" data-case="a">
+<div class="case-pick"><span class="case-label">例子</span><button class="case-btn" data-pick="a" aria-pressed="true">兩男一女</button><button class="case-btn" data-pick="b" aria-pressed="false">三女</button></div>
 <div class="head">
 <p class="eyebrow">A・魯凱族｜家宅與繼承</p>
 <h2>一間家屋，由誰承繼？</h2>
@@ -205,19 +211,32 @@ body.notes-on #notes { display: block; }
 <div class="row" style="gap:64px">
 <div class="stage" style="width:1000px; height:620px">
 <div class="node n-paper" style="left:300px; top:0px; width:400px; height:130px"><p class="node-title">家屋</p><p class="node-sub">vakua katangana｜父母＋未婚子女</p></div>
-<x-connector class="conn fragment" data-fragment-index="1" x1="500" y1="130" x2="150" y2="230" head="end"></x-connector>
-<x-connector class="conn fragment" data-fragment-index="1" x1="500" y1="130" x2="500" y2="230" head="end"></x-connector>
-<x-connector class="conn fragment" data-fragment-index="1" x1="500" y1="130" x2="850" y2="230" head="end"></x-connector>
-<div class="node n-light fragment" data-fragment-index="1" style="left:0px; top:230px; width:300px; height:110px"><p class="node-title">長子</p></div>
-<div class="node n-light fragment" data-fragment-index="1" style="left:350px; top:230px; width:300px; height:110px"><p class="node-title">次子</p></div>
-<div class="node n-light fragment" data-fragment-index="1" style="left:700px; top:230px; width:300px; height:110px"><p class="node-title">女兒</p></div>
-<div class="node n-dark fragment" data-fragment-index="2" style="left:0px; top:230px; width:300px; height:110px"><p class="node-title">長子・承家</p></div>
-<x-connector class="conn fragment" data-fragment-index="3" x1="150" y1="340" x2="150" y2="470" head="end"></x-connector>
-<x-connector class="conn-dash fragment" data-fragment-index="3" x1="500" y1="340" x2="500" y2="470" head="end"></x-connector>
-<x-connector class="conn-dash fragment" data-fragment-index="3" x1="850" y1="340" x2="850" y2="470" head="end"></x-connector>
-<div class="node n-rukai fragment" data-fragment-index="3" style="left:0px; top:470px; width:300px; height:150px"><p class="node-title">本家</p><p class="node-sub">留守原家屋・直系</p></div>
-<div class="node n-light fragment" data-fragment-index="3" style="left:350px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
-<div class="node n-light fragment" data-fragment-index="3" style="left:700px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
+<x-connector class="conn fragment" data-fragment-index="1" data-case="a" x1="500" y1="130" x2="150" y2="230" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="1" data-case="a" x1="500" y1="130" x2="500" y2="230" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="1" data-case="a" x1="500" y1="130" x2="850" y2="230" head="end"></x-connector>
+<div class="node n-light fragment" data-fragment-index="1" data-case="a" style="left:0px; top:230px; width:300px; height:110px"><p class="node-title">姊姊</p></div>
+<div class="node n-light fragment" data-fragment-index="1" data-case="a" style="left:350px; top:230px; width:300px; height:110px"><p class="node-title">哥哥</p></div>
+<div class="node n-light fragment" data-fragment-index="1" data-case="a" style="left:700px; top:230px; width:300px; height:110px"><p class="node-title">弟弟</p></div>
+<div class="node n-dark fragment" data-fragment-index="2" data-case="a" style="left:350px; top:230px; width:300px; height:110px"><p class="node-title">哥哥・承家</p></div>
+<x-connector class="conn-dash fragment" data-fragment-index="3" data-case="a" x1="150" y1="340" x2="150" y2="470" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="3" data-case="a" x1="500" y1="340" x2="500" y2="470" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="3" data-case="a" x1="850" y1="340" x2="850" y2="470" head="end"></x-connector>
+<div class="node n-light fragment" data-fragment-index="3" data-case="a" style="left:0px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
+<div class="node n-rukai fragment" data-fragment-index="3" data-case="a" style="left:350px; top:470px; width:300px; height:150px"><p class="node-title">本家</p><p class="node-sub">留守原家屋・直系</p></div>
+<div class="node n-light fragment" data-fragment-index="3" data-case="a" style="left:700px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
+<x-connector class="conn fragment" data-fragment-index="1" data-case="b" x1="500" y1="130" x2="150" y2="230" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="1" data-case="b" x1="500" y1="130" x2="500" y2="230" head="end"></x-connector>
+<x-connector class="conn fragment" data-fragment-index="1" data-case="b" x1="500" y1="130" x2="850" y2="230" head="end"></x-connector>
+<div class="node n-light fragment" data-fragment-index="1" data-case="b" style="left:0px; top:230px; width:300px; height:110px"><p class="node-title">長女</p></div>
+<div class="node n-light fragment" data-fragment-index="1" data-case="b" style="left:350px; top:230px; width:300px; height:110px"><p class="node-title">次女</p></div>
+<div class="node n-light fragment" data-fragment-index="1" data-case="b" style="left:700px; top:230px; width:300px; height:110px"><p class="node-title">三女</p></div>
+<div class="node n-dark fragment" data-fragment-index="2" data-case="b" style="left:0px; top:230px; width:300px; height:110px"><p class="node-title">長女・承家</p></div>
+<x-connector class="conn fragment" data-fragment-index="3" data-case="b" x1="150" y1="340" x2="150" y2="470" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="3" data-case="b" x1="500" y1="340" x2="500" y2="470" head="end"></x-connector>
+<x-connector class="conn-dash fragment" data-fragment-index="3" data-case="b" x1="850" y1="340" x2="850" y2="470" head="end"></x-connector>
+<div class="node n-rukai fragment" data-fragment-index="3" data-case="b" style="left:0px; top:470px; width:300px; height:150px"><p class="node-title">本家</p><p class="node-sub">留守原家屋・直系</p></div>
+<div class="node n-light fragment" data-fragment-index="3" data-case="b" style="left:350px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
+<div class="node n-light fragment" data-fragment-index="3" data-case="b" style="left:700px; top:470px; width:300px; height:150px"><p class="node-title">分家</p><p class="node-sub">分出・另立家氏</p></div>
 </div>
 <div class="caps">
 <p class="cap-lead">家屋是魯凱親屬組織的基本單位，由一對夫婦與其未婚子女構成。</p>
@@ -497,6 +516,7 @@ var mid=0;
   var ns='http://www.w3.org/2000/svg';
   var svg=document.createElementNS(ns,'svg'); svg.setAttribute('class','xconn'+(el.classList.contains('fragment')?' fragment':'')); svg.setAttribute('aria-hidden','true');
   if(el.hasAttribute('data-fragment-index')) svg.setAttribute('data-fragment-index',el.getAttribute('data-fragment-index'));
+  if(el.hasAttribute('data-case')) svg.setAttribute('data-case',el.getAttribute('data-case'));
   svg.innerHTML='<defs><marker id="'+id+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="'+color+'"/></marker></defs>'+
     '<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="4"'+(dashed?' stroke-dasharray="12 9"':'')+(head!=='none'?' marker-end="url(#'+id+')"':'')+(head==='both'?' marker-start="url(#'+id+')"':'')+'/>';
   el.parentNode.replaceChild(svg,el);
@@ -517,6 +537,15 @@ var frags=slides.map(function(s){
   return order.map(function(o){return groups[o.k];});
 });
 var cur=0, step=0;
+// case picker buttons (e.g. 兩男一女／三女)
+[].forEach.call(stage.querySelectorAll('.case-btn'),function(btn){
+  btn.addEventListener('click',function(e){
+    e.stopPropagation();
+    var sec=btn.closest('section'); sec.setAttribute('data-case',btn.getAttribute('data-pick'));
+    [].forEach.call(sec.querySelectorAll('.case-btn'),function(o){o.setAttribute('aria-pressed',o===btn?'true':'false');});
+    btn.blur();
+  });
+});
 function setFrag(n){
   frags[cur].forEach(function(g,i){g.forEach(function(f){
     var v=i<n; f.classList.toggle('visible',v); f.classList.toggle('current-fragment',v&&i===n-1);
